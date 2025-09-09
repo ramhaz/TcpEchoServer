@@ -1,0 +1,14 @@
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/obj/Debug/net8.0/TcpEchoClient.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/obj/Debug/net8.0/TcpEchoClient.AssemblyInfoInputs.cache
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/obj/Debug/net8.0/TcpEchoClient.AssemblyInfo.cs
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/obj/Debug/net8.0/TcpEchoClient.csproj.CoreCompileInputs.cache
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/bin/Debug/net8.0/TcpEchoClient
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/bin/Debug/net8.0/TcpEchoClient.deps.json
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/bin/Debug/net8.0/TcpEchoClient.runtimeconfig.json
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/bin/Debug/net8.0/TcpEchoClient.dll
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/bin/Debug/net8.0/TcpEchoClient.pdb
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/obj/Debug/net8.0/TcpEchoClient.dll
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/obj/Debug/net8.0/refint/TcpEchoClient.dll
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/obj/Debug/net8.0/TcpEchoClient.pdb
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/obj/Debug/net8.0/TcpEchoClient.genruntimeconfig.cache
+/Users/ramihassani/Desktop/Sjov/TcpEchoServer/TcpEchoClient/obj/Debug/net8.0/ref/TcpEchoClient.dll

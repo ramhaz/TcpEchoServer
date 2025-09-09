@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpEchoServer", "TcpEchoServer\TcpEchoServer.csproj", "{73DDF75A-C060-4E7E-857A-89C4FF38B328}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpEchoClient", "TcpEchoClient\TcpEchoClient.csproj", "{CBF04775-98E3-4D75-BCF7-B0D09B7C54FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestFramework", "TestFramework\TestFramework.csproj", "{C117F45C-97CA-48F0-8348-095770CEDCE6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73DDF75A-C060-4E7E-857A-89C4FF38B328}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73DDF75A-C060-4E7E-857A-89C4FF38B328}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73DDF75A-C060-4E7E-857A-89C4FF38B328}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73DDF75A-C060-4E7E-857A-89C4FF38B328}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CBF04775-98E3-4D75-BCF7-B0D09B7C54FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBF04775-98E3-4D75-BCF7-B0D09B7C54FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBF04775-98E3-4D75-BCF7-B0D09B7C54FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBF04775-98E3-4D75-BCF7-B0D09B7C54FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C117F45C-97CA-48F0-8348-095770CEDCE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C117F45C-97CA-48F0-8348-095770CEDCE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C117F45C-97CA-48F0-8348-095770CEDCE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C117F45C-97CA-48F0-8348-095770CEDCE6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
